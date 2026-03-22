@@ -1,0 +1,14 @@
+learning_rate: 5e-3
+batch_size: 64
+num_classes: 5
+num_epochs: 200
+loss_weight_decay: 0.1
+warmup_epochs: 1
+patience: 60
+val_acc_weight: 0.7
+vall_loss_weight: 0.3
+ema_weight: 0.1 
+score_delta: 0.2
+loss_label_smoothening: 0.1
+lamda: 0.3
+temperature: 0.1
